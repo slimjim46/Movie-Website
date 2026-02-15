@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A collection of movie posters with details and ratings">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols&display=swap" rel="stylesheet">
+    <title>Movie Posters Using HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- SweetAlert2 Library -->
+     <!-- This is the link to the library https://www.jsdelivr.com-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="websiteTitle">Movie Posters Using <abbr title="Hyper Text Markup Language">HTML</abbr></h1>
+        </header>
+        
+        <main>
+            <div id="movieTableContainer">
+                <table id="tableAlbum">
+                    <caption id="albumCaption">Movies Collection</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col"><strong>Poster</strong></th>
+                            <th scope="col"><strong>Name</strong></th>
+                            <th scope="col"><strong>Year</strong></th>
+                            <th scope="col"><strong>Genre</strong></th>
+                            <th scope="col"><strong>Description</strong></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="filter-row">
+                            <td colspan="5" style="text-align: center; padding: 20px;">
+                                <div id="yearFilterButtons" class="filter-buttons">
+                                </div>
+                            </td>
+                        </tr>
+                        <tr id="add-movie-row">
+                            <td colspan="5" style="text-align: center; padding: 30px;">
+                                <button id="openModalBtn" type="button" class="action-btn add-btn">
+                                    + Add New Movie
+                                </button>
+                                <button id="resetDatabaseBtn" type="button" class="action-btn reset-btn">
+                                    Reset Database
+                                </button>
+                                <button id="updateMovieBtn" type="button" class="action-btn update-btn">
+                                    Update Movie
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="sections-wrapper">
+                <section id="descriptionSection">
+                    <h2 id="descriptionTitle">Overall Movie Ratings</h2>
+                    <dl id="descriptionElements"></dl>
+                </section>
+                
+                <nav id="navigationSection" aria-label="Movie Wikipedia links">
+                    <h2 id="navigationTitle">Navigation</h2>
+                    <ol id="navigationElements"></ol>
+                </nav>
+                
+                <section id="creditSection">
+                    <h2 id="creditTitle">Credits</h2>
+                    <ul id="creditNames">
+                        <li>Rowan</li>
+                        <li>Mark</li>
+                    </ul>
+                </section>
+                
+                <aside id="crocodileSection">
+                    <p id="crocodileText">this guy will eat you</p>
+                    <pre>
+     ▄████▀█▄
+   ▄█████████████████▄
+ ▄█████.▼.▼.▼.▼.▼.▼▼▼▼
+▄███████▄.▲.▲▲▲▲▲▲▲▲
+████████████████████▀▀
+                    </pre>
+                </aside>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+    
+    <!-- SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

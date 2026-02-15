@@ -1,0 +1,687 @@
+body {
+    background: rgb(0, 0, 0);
+    background-image: url(https://i.ibb.co/Q7356hfS/background-Img.jpg);
+    background-repeat: repeat;
+}
+
+section {
+    page-break-before: auto;
+    page-break-after: auto;
+}
+
+p {
+    orphans: 2;
+    widows: 2;
+}
+
+figcaption {
+    text-align: center;
+}
+
+pre {
+    font-family: 'Noto Sans Symbols', monospace;
+    color: white;
+}
+
+#websiteTitle {
+    color: white;
+    font-variant: normal;
+    font: normal normal normal 30px Arial, sans-serif;
+}
+
+.image {
+    border-color: rgb(55, 55, 55);
+    border-width: 3px;
+    border-style: inset;
+    margin: 2px 2px 2px 2px;
+    max-width: 100%;
+}
+
+#albumCaption {
+    font-size: 2.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    color: white;
+    margin-bottom: 30px;
+    text-decoration: solid;
+    text-indent: 0;
+    text-transform: capitalize;
+}
+
+#tableAlbum {
+    padding-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    border: 5px solid black;
+    border-spacing: 5px;
+    caption-side: top;
+    float: none;
+    width: 50vw;
+}
+
+#tableAlbum td:last-child {
+    max-width: 250px;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+#tableAlbum th {
+    background-color: #333;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 18px;
+}
+
+#tableAlbum td {
+    padding: 10px;
+    vertical-align: top;
+}
+
+#tableAlbum img {
+    max-width: 150px;
+    height: auto;
+}
+
+#tableAlbum td,
+#tableAlbum th {
+    border-right: 2px solid #666;
+}
+
+#tableAlbum td:last-child,
+#tableAlbum th:last-child {
+    border-right: none;
+}
+
+.genreList {
+    list-style: square;
+}
+
+#descriptionSection {
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    background-color: black;
+    padding-right: 20px;
+    padding-left: 20px;
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 800px;
+}
+
+#descriptionTitle {
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+#descriptionElements > dt {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-left: auto;
+    margin-right: auto;
+    vertical-align: baseline;
+}
+
+#descriptionElements > dd {
+    text-align: center;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    vertical-align: baseline;
+}
+
+#navigationSection {
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    background-color: black;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+#navigationTitle {
+    text-align: center;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+#navigationElements {
+    list-style-type: circle;
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 20px 0;
+}
+
+#navigationElements > li {
+    text-align: center;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+#navigationElements a:link {
+    color: #3498db;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+#navigationElements a:visited {
+    color: #ff0000;
+    border-bottom-color: #9b59b6;
+}
+
+#navigationElements a:hover {
+    color: #ffffff;
+    border-bottom-color: #e74c3c;
+}
+
+#navigationElements a:active {
+    color: #f67809;
+}
+
+#navigationElements a:focus {
+    outline: 3px solid #ff7b00;
+    outline-offset: 3px;
+    color: #ff7b00;
+    outline: none;
+}
+
+#creditSection {
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    background-color: black;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+#creditTitle {
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+#creditNames {
+    list-style-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="%23FFCC00"><circle cx="10" cy="6" r="4"/><path d="M10 12c-3.31 0-6 1.79-6 4v2h12v-2c0-2.21-2.69-4-6-4z"/></svg>');
+    list-style-type: disc;
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 30px auto;
+    display: table;
+    vertical-align: middle;
+}
+
+#creditNames li {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding: 15px 40px;
+    margin: 12px 0;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    border-left: 5px solid #FFCC00;
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+#addMovieFormContainer {
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    max-width: 1200px;
+}
+
+#addMovieFormContainer h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2rem;
+}
+
+.form-table {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.form-table th {
+    background-color: #333;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 18px;
+}
+
+.form-table td {
+    padding: 10px;
+    vertical-align: top;
+    border: 1px solid #ddd;
+}
+
+.form-row td {
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+}
+
+.form-input {
+    width: 90%;
+    padding: 8px;
+    margin: 2px 0;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+.genre-inputs input {
+    margin-right: 5px;
+    margin-bottom: 5px;
+    width: 85%;
+}
+
+#submit-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+}
+
+
+#submit-btn:hover {
+    background-color: #45a049;
+}
+
+#update-btn{
+    margin-top: 100px;
+    background-color: #090577;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 50px;
+    display: block;
+    width: 100%;  
+}
+
+
+#reset-btn{
+    margin-top: 100px;
+    background-color: #d62121;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    width: 100%;
+}
+
+.form-help {
+    font-size: 0.8em;
+    color: #666;
+    margin-top: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+textarea.form-input {
+    resize: vertical;
+    min-height: 60px;
+}
+
+#addMovieForm {
+    display: block;
+}
+
+#crocodileSection {
+    position: relative;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+#crocodileText {
+    color: white;
+    position: absolute;
+    bottom: 100px;
+    left: 100px;
+    right: 0px;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px black;
+    z-index: 1;
+    font-style: italic;
+}
+
+#crocodileSection pre {
+    margin: 0;
+    line-height: 1;
+    font-family: "Courier New", monospace;
+}
+
+
+#add-movie-row td {
+    text-align: center;
+    padding: 30px !important;
+}
+
+
+.action-btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: white;
+    min-width: 150px;
+}
+
+
+.add-btn {
+    background: linear-gradient(to right, #4CAF50, #45a049);
+}
+
+.reset-btn {
+    background: linear-gradient(to right, #f44336, #d32f2f);
+}
+
+.update-btn {
+    background: linear-gradient(to right, #2196F3, #1976D2);
+}
+
+
+.action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.add-btn:hover {
+    background: linear-gradient(to right, #45a049, #3d8b40);
+}
+
+.reset-btn:hover {
+    background: linear-gradient(to right, #d32f2f, #c62828);
+}
+
+.update-btn:hover {
+    background: linear-gradient(to right, #1976D2, #1565C0);
+}
+
+
+.action-btn:active {
+    transform: translateY(0);
+}
+
+
+.swal2-input, .swal2-textarea {
+    margin: 10px 0;
+}
+
+.swal2-textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Filter buttons styles */
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    padding: 10px;
+}
+
+.year-btn {
+    padding: 6px 12px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+.year-btn:hover {
+    background-color: #5a6268;
+    transform: translateY(-1px);
+}
+
+.year-btn.active {
+    background-color: #007bff;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,123,255,0.3);
+}
+
+.year-btn.all {
+    background-color: #28a745;
+}
+
+.year-btn.all.active {
+    background-color: #218838;
+}
+
+/* Action buttons styles */
+.action-btn {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.add-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.add-btn:hover {
+    background-color: #218838;
+}
+
+.reset-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.reset-btn:hover {
+    background-color: #c82333;
+}
+
+.update-btn {
+    background-color: #ffc107;
+    color: #ffffff;
+}
+
+.update-btn:hover {
+    background-color: #e0a800;
+}
+
+/* ===== MOBILE FIXES ONLY - ADD THIS AT THE END ===== */
+
+/* Make table scrollable on small screens */
+#movieTableContainer {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+#tableAlbum {
+    width: auto;
+    min-width: 600px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    #websiteTitle {
+        font-size: 24px;
+        text-align: center;
+    }
+    
+    #albumCaption {
+        font-size: 1.8rem;
+    }
+    
+    #tableAlbum th {
+        font-size: 14px;
+        padding: 8px;
+    }
+    
+    #tableAlbum td {
+        font-size: 13px;
+        padding: 8px;
+    }
+    
+    #tableAlbum img {
+        max-width: 100px;
+    }
+    
+    .action-btn {
+        display: block;
+        width: 90%;
+        max-width: 250px;
+        margin: 10px auto;
+        min-width: auto;
+    }
+    
+    #add-movie-row td {
+        padding: 15px !important;
+    }
+    
+    /* Sections */
+    .sections-wrapper {
+        padding: 10px;
+    }
+    
+    #descriptionSection,
+    #navigationSection,
+    #creditSection {
+        width: 100%;
+        max-width: 100%;
+        margin: 30px auto;
+        padding: 20px;
+    }
+    
+    #descriptionTitle,
+    #navigationTitle,
+    #creditTitle {
+        font-size: 1.8rem;
+    }
+    
+    #descriptionElements > dt {
+        font-size: 1.2rem;
+    }
+    
+    #descriptionElements > dd {
+        font-size: 1.1rem;
+    }
+    
+    #navigationElements > li {
+        font-size: 1.1rem;
+    }
+    
+    #creditNames li {
+        font-size: 1.2rem;
+        padding: 10px 20px;
+    }
+    
+    /* Crocodile positioning for mobile - FIXED VERSION */
+    #crocodileSection {
+        position: relative;
+        text-align: left;
+        margin: 40px 0 0 20px;
+        display: block;
+    }
+    
+    #crocodileText {
+        position: relative;
+        text-align: left;
+        margin-bottom: 10px;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+    
+    #crocodileSection pre {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    #tableAlbum {
+        min-width: 500px;
+    }
+    
+    #tableAlbum img {
+        max-width: 80px;
+    }
+    
+    .filter-buttons {
+        gap: 5px;
+    }
+    
+    .year-btn {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+    
+    #crocodileSection {
+        margin: 40px 0 0 10px;
+    }
+    
+    #crocodileSection pre {
+        font-size: 8px;
+    }
+}
